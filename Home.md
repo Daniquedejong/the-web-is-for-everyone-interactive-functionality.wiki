@@ -3,3 +3,4 @@
 3. [Bouwen](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen)
 4. [Integreren](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/4.-Integreren)
 5. [Testen](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen)
+6. [Samenwerken](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/6.-Samenwerken)
