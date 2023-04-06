@@ -5,3 +5,4 @@
 5. [Testen](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen)
 6. [Samenwerken](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/6.-Samenwerken)
 7. [Bewijslast](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/7.-Bewijslast-gedragscriteria)
+[8. Vini Mini feedback](https://github.com/Daniquedejong/the-web-is-for-everyone-interactive-functionality/wiki/8.-Vini-Mini-feedback)
